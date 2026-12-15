@@ -1,0 +1,127 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  display: flex;
+  flex-direction: column;
+  background-image: url(./images/desktop/image-hero.jpg);
+  display: flex;
+  flex-direction: column;
+  background-repeat: no-repeat;
+  background-size: cover;
+  gap: 40px;
+  padding: 50px 80px 220px 80px;
+}
+.top-text {
+  border-color: white;
+  border: 1px solid;
+  padding: 20px;
+  width: 40vw;
+  color: white;
+  font-size: 30px;
+}
+.secound-part {
+  background-color: hsl(0, 0%, 100%);
+  padding: 80px;
+}
+.first-line {
+  display: flex;
+  justify-content: space-between;
+}
+.link {
+  color: white;
+  text-decoration: none;
+}
+.middle-text {
+  background-color: hsl(0, 0%, 100%);
+  position: absolute;
+  top: 930px;
+  left: 615px;
+  padding: 50px;
+}
+.before-grid {
+  display: flex;
+  justify-content: space-between;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  row-gap: 30px;
+}
+footer {
+  display: flex;
+  flex-direction: column;
+  background-color: black;
+  gap: 20px;
+  padding: 20px 80px;
+}
+.last-line {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+button {
+  background-color: white;
+  width: 100px;
+}
+.last {
+  color: white;
+  text-decoration: none;
+}
+.icons {
+  gap: 20px;
+}
+.deep {
+  position: absolute;
+  bottom: -1130px;
+  left: 120px;
+  color: white;
+}
+.night {
+  position: absolute;
+  bottom: -1130px;
+  color: white;
+  left: 400px;
+}
+.soccer {
+  position: absolute;
+  bottom: -1130px;
+  left: 715px;
+  color: white;
+}
+.the {
+  position: absolute;
+  bottom: -1130px;
+  left: 1015px;
+  color: white;
+}
+.above {
+  position: absolute;
+  bottom: -1620px;
+  left: 110px;
+  color: hsl(0, 0%, 85%);
+}
+.pocket {
+  position: absolute;
+  bottom: -1620px;
+  left: 400px;
+  color: hsl(0, 0%, 85%);
+}
+.curiosity {
+  position: absolute;
+  bottom: -1620px;
+  left: 715px;
+  color: hsl(0, 0%, 85%);
+}
+.fisheye {
+  position: absolute;
+  bottom: -1620px;
+  left: 1005px;
+  color: hsl(0, 0%, 85%);
+}
